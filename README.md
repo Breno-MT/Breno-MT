@@ -4,51 +4,11 @@
   </a>
 </div>
 
-```bash
-breno@mt:~$ whoami
-Breno Martins Teixeira — Software Engineer
-
-breno@mt:~$ cat about.txt
-> Building scalable web applications since December 2022.
-> Focused on end-to-end architecture, RESTful APIs, high-concurrency backends,
-  cloud-native systems, automation, and CI/CD pipelines.
-> Location  : Porto Alegre, Brazil
-> Education : B.S. in Software Engineering @ Gran University
-> English   : EF SET C1 Advanced
-> Exploring : Distributed systems, database internals, C, AI Engineering and real-time apps
-```
-
----
-
-```bash
-breno@mt:~$ cat experience.log
-[2026 - Now ] BRS Healthcare    | Mid-Level Dev  -> Leading architecture across 3 critical healthcare projects & CI/CD
-[2025 - 2026] BRS Healthcare    | Junior Dev     -> Healthcare backends & real-time scheduling APIs (20k+ patients/yr)
-[2025 - 2025] Letrearte System  | Contract Dev   -> Python/Flask & React apps, Public Procurement Portal & Pytest suites
-[2024 - 2025] Gnovit            | Junior Dev     -> Scaled Python/FastAPI & Vue systems to 10k+ active / 1k+ concurrent users
-[2022 - 2023] Conecta Nuvem     | Intern Dev     -> Cloud-native SaaS on GCP (Cloud Run, Firebase) & Vue/Vuetify UIs
-```
-
-```bash
-breno@mt:~$ ls -la ./projects
-drwxr-xr-x  telemedicine-platform/   # Full-stack health platform (Jitsi auth, EHR, Galax Pay, Docker, CI/CD)
-drwxr-xr-x  signal-hub/              # High-concurrency traffic control & live chat (FastAPI, RabbitMQ, Redis, React, WS)
-drwxr-xr-x  miniforum/               # Async message-driven forum architecture (Python, RabbitMQ)
-drwxr-xr-x  flight-weather/          # Real-time global flight & weather dashboard (React, TypeScript, OpenSky API)
--rw-r--r--  portfolio.url            # [https://brenomt.dev](https://brenomt.dev)
-```
-
----
-
-```bash
-breno@mt:~$ cat stack.conf
-[backend]    Python (FastAPI, Flask, Django, Flet) • PHP (Laravel) • C
-[frontend]   JavaScript • TypeScript • Vue.js (Vuetify) • React • HTML5 • CSS3 • Bootstrap • Bulma
-[databases]  PostgreSQL • MongoDB • MySQL
-[cloud_ops]  AWS (EC2, Lambda, S3, RDS) • GCP (Cloud Run, App Engine, Firebase) • Docker • Linux • Git • GitHub Actions (CI/CD)
-[messaging]  RabbitMQ • Kafka • Redis
-[quality]    Pytest • TDD • Unit Testing • RESTful APIs • Microservices
-```
+<div align="center">
+  <a href="https://brenomt.dev">
+    <img width="100%" src="./breno-terminal.svg" alt="breno@mt terminal profile" />
+  </a>
+</div>
 
 <div align="center">
   <br/>
