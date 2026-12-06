@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 650" width="100%">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191029" />
+      <stop offset="55%" stop-color="#141122" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+    }
+    .title { font-size: 12.5px; fill: #c4b5fd; }
+    .user  { fill: #ec4899; font-weight: 700; }
+    .sep   { fill: #94a3b8; }
+    .path  { fill: #60a5fa; font-weight: 700; }
+    .sym   { fill: #a855f7; font-weight: 700; }
+    .cmd   { fill: #f8fafc; font-weight: 600; }
+    .key   { fill: #c084fc; font-weight: 600; }
+    .val   { fill: #e2e8f0; }
+    .muted { fill: #94a3b8; }
+    .perm  { fill: #64748b; }
+    .dir   { fill: #60a5fa; font-weight: 700; }
+    .file  { fill: #f472b6; font-weight: 700; }
+    .sec   { fill: #f472b6; font-weight: 700; }
+    .dot   { fill: #8b5cf6; }
+  </style>
+
+  
+  <rect x="2" y="2" width="916" height="646" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2" />
+
+  
+  <line x1="2" y1="36" x2="918" y2="36" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1" />
+  <circle cx="24" cy="19" r="5.5" fill="#ec4899" />
+  <circle cx="43" cy="19" r="5.5" fill="#8b5cf6" />
+  <circle cx="62" cy="19" r="5.5" fill="#3b82f6" />
+  <text x="460" y="23" text-anchor="middle" class="mono title">breno@mt: ~/profile — bash</text>
+
+  
+  <text x="26" y="68" class="mono">
+    <tspan class="user">breno@mt</tspan><tspan class="sep">:</tspan><tspan class="path">~</tspan><tspan class="sym">$ </tspan><tspan class="cmd">cat about.txt</tspan>
+  </text>
+  <text x="26" y="94" class="mono"><tspan class="sym">&gt; </tspan><tspan class="val">Building scalable web applications since December 2022.</tspan></text>
+  <text x="26" y="116" class="mono"><tspan class="sym">&gt; </tspan><tspan class="val">Focused on end-to-end architecture, RESTful APIs, high-concurrency backends,</tspan></text>
+  <text x="42" y="136" class="mono val">cloud-native systems, automation, and CI/CD pipelines.</text>
+  <text x="26" y="162" class="mono"><tspan class="key">Location  </tspan><tspan class="sep">: </tspan><tspan class="val">Porto Alegre, Brazil</tspan></text>
+  <text x="26" y="184" class="mono"><tspan class="key">Education </tspan><tspan class="sep">: </tspan><tspan class="val">B.S. in Software Engineering @ Gran University</tspan></text>
+  <text x="26" y="206" class="mono"><tspan class="key">English   </tspan><tspan class="sep">: </tspan><tspan class="val">EF SET C1 Advanced</tspan></text>
+  <text x="26" y="228" class="mono"><tspan class="key">Exploring </tspan><tspan class="sep">: </tspan><tspan class="val">Distributed systems, database internals, C, AI Engineering &amp; real-time apps</tspan></text>
+
+  
+  <line x1="26" y1="250" x2="894" y2="250" stroke="#8b5cf6" stroke-opacity="0.25" stroke-dasharray="4 4" />
+
+  
+  <text x="26" y="280" class="mono">
+    <tspan class="user">breno@mt</tspan><tspan class="sep">:</tspan><tspan class="path">~</tspan><tspan class="sym">$ </tspan><tspan class="cmd">ls -la ./projects</tspan>
+  </text>
+
+  <text x="26" y="308" class="mono">
+    <tspan class="perm">drwxr-xr-x  </tspan><tspan class="dir">signal-hub/     </tspan><tspan class="muted"># High-concurrency traffic control &amp; live chat</tspan>
+  </text>
+  <text x="268" y="328" class="mono key">(FastAPI, RabbitMQ, Redis, React, WS)</text>
+
+  <text x="26" y="354" class="mono">
+    <tspan class="perm">drwxr-xr-x  </tspan><tspan class="dir">miniforum/      </tspan><tspan class="muted"># Async message-driven forum architecture</tspan>
+  </text>
+  <text x="268" y="374" class="mono key">(Python, RabbitMQ)</text>
+
+  <text x="26" y="400" class="mono">
+    <tspan class="perm">drwxr-xr-x  </tspan><tspan class="dir">flight-weather/ </tspan><tspan class="muted"># Real-time global flight &amp; weather dashboard</tspan>
+  </text>
+  <text x="268" y="420" class="mono key">(React, TypeScript, OpenSky API)</text>
+
+  <text x="26" y="446" class="mono">
+    <tspan class="perm">-rw-r--r--  </tspan><tspan class="file">portfolio.url   </tspan><tspan class="muted"># </tspan><tspan class="path">https://brenomt.dev</tspan>
+  </text>
+
+  
+  <line x1="26" y1="468" x2="894" y2="468" stroke="#8b5cf6" stroke-opacity="0.25" stroke-dasharray="4 4" />
+
+  
+  <text x="26" y="498" class="mono">
+    <tspan class="user">breno@mt</tspan><tspan class="sep">:</tspan><tspan class="path">~</tspan><tspan class="sym">$ </tspan><tspan class="cmd">cat stack.conf</tspan>
+  </text>
+
+  <text x="26" y="524" class="mono"><tspan class="sec">[backend]   </tspan><tspan class="val">Python (FastAPI, Flask, Django, Flet) • PHP (Laravel) • C</tspan></text>
+  <text x="26" y="546" class="mono"><tspan class="sec">[frontend]  </tspan><tspan class="val">JavaScript • TypeScript • Vue.js (Vuetify) • React • HTML5 • CSS3 • Bootstrap • Bulma</tspan></text>
+  <text x="26" y="568" class="mono"><tspan class="sec">[databases] </tspan><tspan class="val">PostgreSQL • MongoDB • MySQL</tspan></text>
+  <text x="26" y="590" class="mono"><tspan class="sec">[cloud_ops] </tspan><tspan class="val">AWS (EC2, Lambda, S3, RDS) • GCP (Cloud Run, App Engine, Firebase)</tspan></text>
+  <text x="128" y="608" class="mono val">Docker • Linux • Git • GitHub Actions (CI/CD)</text>
+  <text x="26" y="630" class="mono"><tspan class="sec">[messaging] </tspan><tspan class="val">RabbitMQ • Kafka • Redis   </tspan><tspan class="sec">[quality] </tspan><tspan class="val">Pytest • TDD • Unit Testing • REST • Microservices</tspan></text>
+</svg>
